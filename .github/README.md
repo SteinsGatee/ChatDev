@@ -8,12 +8,10 @@
 
 ChatDev 让多个 AI 角色分工协作完成任务。这是我的分支，只为修一个问题：对话保存后再读取，每次工具调用附带的信息都会丢失。
 
-| | |
-| :-- | :-- |
-| 上游状态 | [#779](https://github.com/OpenBMB/ChatDev/pull/779) 已提交，等维护者审核（2026-12-31） |
-| 改了哪里 | [`entity/messages.py`](../entity/messages.py)，加了一个 6 行的方法，另加 2 项测试 · [看差异](https://github.com/OpenBMB/ChatDev/pull/779/files) |
-| 影响 | 用 Gemini 模型，并且会保存、恢复对话的流程 |
-| 测试 | 消息保存与读取的 2 项测试通过 |
+- **上游状态**：[#779](https://github.com/OpenBMB/ChatDev/pull/779) 已提交，等维护者审核（2026-12-31）
+- **改了哪里**：[`entity/messages.py`](../entity/messages.py)，加了一个 6 行的方法，另加 2 项测试 · [看差异](https://github.com/OpenBMB/ChatDev/pull/779/files)
+- **影响**：用 Gemini 模型，并且会保存、恢复对话的流程
+- **测试**：消息保存与读取的 2 项测试通过
 
 ## 为什么会出错
 

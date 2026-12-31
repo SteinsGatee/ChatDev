@@ -6,12 +6,10 @@
 
 ChatDev has several AI roles work through a task together. This is my fork, kept for one fix: saving a conversation and loading it again lost the extra information attached to every tool call.
 
-| | |
-| :-- | :-- |
-| Upstream status | [#779](https://github.com/OpenBMB/ChatDev/pull/779) submitted, waiting for review (2026-12-31) |
-| What changed | [`entity/messages.py`](../entity/messages.py), one new 6-line method plus 2 tests · [See the diff](https://github.com/OpenBMB/ChatDev/pull/779/files) |
-| Effect | Workflows that use Gemini models and save and restore their conversations |
-| Tests | Both message save-and-load tests pass |
+- **Upstream status**: [#779](https://github.com/OpenBMB/ChatDev/pull/779) submitted, waiting for review (2026-12-31)
+- **What changed**: [`entity/messages.py`](../entity/messages.py), one new 6-line method plus 2 tests · [See the diff](https://github.com/OpenBMB/ChatDev/pull/779/files)
+- **Effect**: Workflows that use Gemini models and save and restore their conversations
+- **Tests**: Both message save-and-load tests pass
 
 ## Why it failed
 
